@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Trpo_10_Vaar_2/1.0.0": {
+        "runtime": {
+          "Trpo_10_Vaar_2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Trpo_10_Vaar_2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
