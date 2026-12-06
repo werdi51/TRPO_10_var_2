@@ -9,7 +9,9 @@
     
     <Grid>
 
-        <Grid.RowDefinitions>
+        <Frame x:Name="Framee" NavigationUIVisibility="Hidden"/>
+
+        <!--<Grid.RowDefinitions>
             <RowDefinition Height="20"/>
             <RowDefinition Height="*"></RowDefinition>
             <RowDefinition Height="*"></RowDefinition>
@@ -30,7 +32,7 @@
         <StackPanel Grid.Column="1" Grid.Row="1" Grid.RowSpan="2">
             <DataGrid Height="auto">
                 <DataGrid.Columns>
-                    <!--<DataGridTemplateColumn>l,ok.m ijni njn 
+                    --><!--<DataGridTemplateColumn>l,ok.m ijni njn 
                         <DataGridTemplateColumn.CellTemplate>
                     ооооо
 
@@ -40,7 +42,7 @@
                                 
                             </DataTemplate>
                         </DataGridTemplateColumn.CellTemplate>
-                    </DataGridTemplateColumn>-->
+                    </DataGridTemplateColumn>--><!--
                     <DataGridTextColumn Header="Категория траты" Width="*"/>
                     <DataGridTextColumn Header="сумма" Width="*"/>
                     <DataGridTextColumn Header="дата" Width="*"/>
@@ -49,7 +51,7 @@
                 </DataGrid.Columns>
 
             </DataGrid>
-        </StackPanel>
+        </StackPanel>-->
 
     </Grid>
 

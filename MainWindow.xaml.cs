@@ -8,6 +8,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using Trpo_10_Vaar_2.Pages;
 
 namespace Trpo_10_Vaar_2
 {
@@ -19,6 +20,8 @@ namespace Trpo_10_Vaar_2
         public MainWindow()
         {
             InitializeComponent();
+
+            Framee.Navigate(new MainPage());
         }
     }
 }
