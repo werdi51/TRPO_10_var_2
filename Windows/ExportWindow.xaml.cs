@@ -11,6 +11,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
+using Trpo_10_Vaar_2.Pages.ExportWindowPages;
 
 namespace Trpo_10_Vaar_2.Windows
 {
@@ -22,6 +23,8 @@ namespace Trpo_10_Vaar_2.Windows
         public ExportWindow()
         {
             InitializeComponent();
+
+            ExportManagerFrame.Navigate(new ChoiseWayToExportPage());
         }
     }
 }

@@ -5,8 +5,8 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Trpo_10_Vaar_2.Windows"
         mc:Ignorable="d"
-        Title="ExportWindow" Height="450" Width="800">
+        Title="ExportWindow" Height="300" Width="410">
     <Grid>
-        
+        <Frame x:Name="ExportManagerFrame" NavigationUIVisibility="Hidden"/>
     </Grid>
 </Window>

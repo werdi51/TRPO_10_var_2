@@ -4,16 +4,12 @@ C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\bin\Debug\net10.0-windows
 C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\bin\Debug\net10.0-windows7.0\Trpo_10_Vaar_2.dll
 C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\bin\Debug\net10.0-windows7.0\Trpo_10_Vaar_2.pdb
 C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\MainWindow.g.cs
-C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Pages\AddNewPage.g.cs
-C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Pages\MainPage.g.cs
 C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Windows\AddCategory.g.cs
 C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Windows\ExportWindow.g.cs
 C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\App.g.cs
 C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Trpo_10_Vaar_2_MarkupCompile.cache
 C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Trpo_10_Vaar_2_MarkupCompile.lref
 C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\MainWindow.baml
-C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Pages\AddNewPage.baml
-C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Pages\MainPage.baml
 C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Windows\AddCategory.baml
 C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Windows\ExportWindow.baml
 C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Trpo_10_Vaar_2.g.resources
@@ -28,3 +24,9 @@ C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows
 C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Trpo_10_Vaar_2.genruntimeconfig.cache
 C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\ref\Trpo_10_Vaar_2.dll
 C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Trpo_10_.D01882DF.Up2Date
+C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Pages\MainWindowPages\AddNewPage.g.cs
+C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Pages\MainWindowPages\MainPage.g.cs
+C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Pages\MainWindowPages\AddNewPage.baml
+C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Pages\MainWindowPages\MainPage.baml
+C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Pages\ExportWindowPages\ChoiseWayToExportPage.g.cs
+C:\Users\anton\OneDrive\Desktop\NeSys\10\TRPO_10_var_2\obj\Debug\net10.0-windows7.0\Pages\ExportWindowPages\ChoiseWayToExportPage.baml
